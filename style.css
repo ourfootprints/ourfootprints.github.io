@@ -89,6 +89,13 @@ a { color: inherit; }
 .nav-cta { background: var(--ink); color: var(--paper); font-weight: 560; }
 .nav-cta:hover { background: var(--accent); color: var(--accent-ink); }
 @media (min-width: 920px) { .nav ul { display: flex; } }
+.nav-store { display: flex; align-items: center; gap: .45rem; padding: .3rem .8rem .3rem .55rem; margin-left: .2rem; border-radius: 999px; background: var(--ink); color: var(--paper); font-size: .85rem; font-weight: 620; letter-spacing: -.01em; line-height: 1.05; white-space: nowrap; }
+.nav-store svg { width: 1.05rem; flex: none; }
+.nav-store small { display: block; font-size: .6rem; font-weight: 500; letter-spacing: .09em; text-transform: uppercase; opacity: .75; }
+.nav-store + .nav-cta { background: transparent; color: var(--ink-2); font-weight: 500; }
+.nav-store + .nav-cta:hover { background: var(--accent-soft); color: var(--ink); }
+@media (max-width: 520px) { .brand { font-size: 0; gap: 0; padding-right: .3rem; } }
+
 
 /* type */
 h1, h2, h3 { font-family: var(--display); margin: 0; letter-spacing: -.038em; line-height: 1.02; font-weight: 700; text-wrap: balance; }
@@ -220,7 +227,7 @@ section { position: relative; padding: 6rem 0; }
 .stamp text { font: 700 10.5px var(--mono); letter-spacing: 2.6px; fill: currentColor; text-transform: uppercase; }
 @media (max-width: 767px) {
   .pc-a { left: -.5rem; width: 8.5rem; } .pc-b { right: -.5rem; width: 8rem; bottom: 34%; }
-  .stamp { width: 5.5rem; right: 0; }
+  .stamp { width: 5rem; right: -.25rem; top: -2.75rem; }
 }
 
 /* section head */
