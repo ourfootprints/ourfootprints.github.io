@@ -42,27 +42,6 @@
 
 <main id="main">
   <section class="hero" id="top">
-    <svg class="world" viewBox="0 6 360 150" aria-hidden="true" focusable="false">
-      <defs>
-        <mask id="m1" maskUnits="userSpaceOnUse"><path class="w-mask" pathLength="1" d="M158.1 25.9Q158 42 170.9 51.3Q245 0 315.8 55"/></mask>
-        <mask id="m2" maskUnits="userSpaceOnUse"><path class="w-mask late" pathLength="1" d="M170.9 51.3Q188 38 205.4 53.6"/></mask>
-      </defs>
-      <use href="#land" class="w-land" width="360" height="180"/>
-      <path class="w-route" mask="url(#m1)" d="M158.1 25.9Q158 42 170.9 51.3Q245 0 315.8 55"/>
-      <path class="w-route wish" mask="url(#m2)" d="M170.9 51.3Q188 38 205.4 53.6"/>
-      <circle class="ring" style="--d:1.2s" cx="158.1" cy="24" r="2.2"/>
-      <circle class="ring" style="--d:2.2s" cx="170.9" cy="49.4" r="2.2"/>
-      <circle class="ring" style="--d:3.4s" cx="315.8" cy="53.1" r="2.2"/>
-      <g transform="translate(158.1 25.9)"><g class="drop" style="--d:.7s"><use href="#pin" class="pin-v"/></g></g>
-      <g transform="translate(170.9 51.3)"><g class="drop" style="--d:1.5s"><use href="#pin" class="pin-v"/></g></g>
-      <g transform="translate(315.8 55)"><g class="drop" style="--d:3.2s"><use href="#pin" class="pin-v"/></g></g>
-      <g transform="translate(205.4 53.6)"><g class="drop" style="--d:4.2s"><use href="#pin" class="pin-w"/></g></g>
-      <text class="w-label" x="155" y="28.5" text-anchor="end">Reykjavík</text>
-      <text class="w-label" x="168" y="54" text-anchor="end">Lisbon</text>
-      <text class="w-label" x="320" y="56">Kyoto</text>
-      <text class="w-label" x="203" y="58">Santorini</text>
-    </svg>
-
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <h1><span>Every place</span><span>you've been.</span><span><i>Only yours.</i></span></h1>
@@ -77,9 +56,28 @@
       </div>
 
       <div class="stage">
+        <svg class="world" viewBox="0 6 360 150" aria-hidden="true" focusable="false">
+          <defs>
+            <mask id="m1" maskUnits="userSpaceOnUse"><path class="w-mask" pathLength="1" d="M158.1 25.9Q158 42 170.9 51.3Q245 0 315.8 55"/></mask>
+            <mask id="m2" maskUnits="userSpaceOnUse"><path class="w-mask late" pathLength="1" d="M170.9 51.3Q188 38 205.4 53.6"/></mask>
+          </defs>
+          <use href="#land" class="w-land" width="360" height="180"/>
+          <path class="w-route" mask="url(#m1)" d="M158.1 25.9Q158 42 170.9 51.3Q245 0 315.8 55"/>
+          <path class="w-route wish" mask="url(#m2)" d="M170.9 51.3Q188 38 205.4 53.6"/>
+          <circle class="ring" style="--d:1.2s" cx="158.1" cy="24" r="2.2"/>
+          <circle class="ring" style="--d:2.2s" cx="170.9" cy="49.4" r="2.2"/>
+          <circle class="ring" style="--d:3.4s" cx="315.8" cy="53.1" r="2.2"/>
+          <g transform="translate(158.1 25.9)"><g class="drop" style="--d:.7s"><use href="#pin" class="pin-v"/></g></g>
+          <g transform="translate(170.9 51.3)"><g class="drop" style="--d:1.5s"><use href="#pin" class="pin-v"/></g></g>
+          <g transform="translate(315.8 55)"><g class="drop" style="--d:3.2s"><use href="#pin" class="pin-v"/></g></g>
+          <g transform="translate(205.4 53.6)"><g class="drop" style="--d:4.2s"><use href="#pin" class="pin-w"/></g></g>
+          <text class="w-label" x="155" y="28.5" text-anchor="end">Reykjavík</text>
+          <text class="w-label" x="168" y="54" text-anchor="end">Lisbon</text>
+          <text class="w-label" x="320" y="52">Kyoto</text>
+        </svg>
         <figure class="postcard pc-a" aria-hidden="true">
           <img src="images/kinkaku.webp" alt="" width="1200" height="800">
-          <p>Kyoto. Gold everywhere, even the reflection.</p>
+          <p>Kyoto. Gold everywhere, even the&nbsp;reflection.</p>
           <small>Visited, Apr 2025</small>
         </figure>
         <div class="phone" role="img" aria-label="The app's map screen, with pins on Reykjavík and Lisbon and a wishlist pin on Santorini, and Santorini's place card open at the bottom.">
@@ -194,7 +192,7 @@
 
         <article class="cell b-wish shell rv" style="--i:1">
           <div class="core">
-            <div class="photo"><img src="images/santorini-sunset.webp" alt="Sunset over the caldera from a whitewashed terrace in Santorini" width="1200" height="800" loading="lazy"><span class="chip sun">Wishlist</span></div>
+            <div class="photo"><img src="images/santorini-sunset.webp" srcset="images/santorini-sunset.webp 1200w, images/santorini-sunset-2400.webp 2400w" sizes="(min-width: 1440px) 700px, (min-width: 960px) 50vw, 100vw" alt="Sunset over the caldera from a whitewashed terrace in Santorini" width="1200" height="800" loading="lazy"><span class="chip sun">Wishlist</span></div>
             <div class="body">
               <h3>Santorini, someday.</h3>
               <p>Wishlist places come with quick links for when someday turns into soon.</p>
@@ -242,8 +240,8 @@
         <p class="lead">Keep your Personal map, and start Group maps for a couple, a family or friends.</p>
         <ul class="ticks">
           <li>Phones sync directly over the same Wi-Fi, with a pairing code.</li>
-          <li>Encrypted, phone to phone. No cloud in between.</li>
-          <li>Incoming changes show up for review before they land.</li>
+          <li>Encrypted, phone to phone. No cloud in&nbsp;between.</li>
+          <li>Incoming changes show up for review before they&nbsp;land.</li>
         </ul>
       </div>
       <div class="duo rv" style="--i:1" role="img" aria-label="Two phones syncing a group map called Maya and Leo over Wi-Fi. One shows the group's places, the other shows three incoming changes to review.">
@@ -304,9 +302,9 @@
         <div class="phone" role="img" aria-label="A reel playing photos from Iceland with music: the northern lights, icebergs, and an empty road through green hills.">
           <span class="cam"></span>
           <div class="screen">
-            <div class="frame"><img src="images/aurora.webp" alt="" width="1200" height="801" loading="lazy"></div>
-            <div class="frame"><img src="images/icebergs.webp" alt="" width="1200" height="800" loading="lazy"></div>
-            <div class="frame"><img src="images/road.webp" alt="" width="1200" height="675" loading="lazy"></div>
+            <div class="frame"><img src="images/aurora.webp" srcset="images/aurora.webp 1200w, images/aurora-2400.webp 2400w" sizes="1000px" alt="" width="1200" height="801" loading="lazy"></div>
+            <div class="frame"><img src="images/icebergs.webp" srcset="images/icebergs.webp 1200w, images/icebergs-2400.webp 2400w" sizes="1000px" alt="" width="1200" height="800" loading="lazy"></div>
+            <div class="frame"><img src="images/road.webp" srcset="images/road.webp 1200w, images/road-2400.webp 2400w" sizes="1000px" alt="" width="1200" height="675" loading="lazy"></div>
             <div class="bars"><span></span><span></span><span></span></div>
             <span class="music"><i><span></span><span></span><span></span></i>Music picked for you</span>
             <div class="cap"><b>Iceland</b><small>Feb 2024</small></div>
@@ -332,7 +330,7 @@
   <section id="offline" aria-labelledby="offline-h">
     <div class="wrap">
       <div class="stop"><div class="offline-photo rv">
-        <img src="images/road.webp" alt="An empty two-lane road running through green hills in Iceland under a grey sky" width="1200" height="675" loading="lazy">
+        <img src="images/road.webp" srcset="images/road.webp 1200w, images/road-2400.webp 2400w" sizes="(min-width: 1440px) 1336px, (min-width: 960px) 100vw, 60rem" alt="An empty two-lane road running through green hills in Iceland under a grey sky" width="1200" height="675" loading="lazy">
         <div class="offline-inner">
           <div class="copy">
             <p class="stat">1.2M<small>places</small></p>
@@ -358,12 +356,12 @@
         <p class="lead">The short answers. The full detail lives in the <a href="privacy.html">privacy policy</a>.</p>
       </div>
       <div class="faq">
-        <details class="rv"><summary>When can I get it?</summary><p>Our Footprints is coming soon to Google Play. Android comes first; an iPhone version follows later.</p></details>
-        <details class="rv"><summary>Do I need an account?</summary><p>No. There are no accounts, no ads and no tracking. You open the app and start pinning.</p></details>
-        <details class="rv"><summary>Where is my data kept?</summary><p>On your phone, and nowhere else. There are no servers. You can back up to a file any time, or export a <code>.footprints</code> bundle and send it by AirDrop, WhatsApp or email.</p></details>
-        <details class="rv"><summary>How does sharing a map work?</summary><p>Make a Group map, then sync with the other phones while you're on the same Wi-Fi. One phone shows a pairing code, the others type it in, and the places travel directly between phones, encrypted. No cloud is involved.</p></details>
-        <details class="rv"><summary>Does it really work offline?</summary><p>Yes. The map data downloads with the app, and search covers 1.2 million places without a connection. Reel music is bundled in too.</p></details>
-        <details class="rv"><summary>What happens when I change phones?</summary><p>Back up to a file or export a <code>.footprints</code> bundle and import it on the new phone. On Android, the direct phone-to-phone transfer can also copy your places and photos across; the map data downloads again on the new phone.</p></details>
+        <details class="rv"><summary>When can I get&nbsp;it?</summary><p>Our Footprints is coming soon to Google Play. Android comes first; an iPhone version follows later.</p></details>
+        <details class="rv"><summary>Do I need an&nbsp;account?</summary><p>No. There are no accounts, no ads and no tracking. You open the app and start pinning.</p></details>
+        <details class="rv"><summary>Where is my data&nbsp;kept?</summary><p>On your phone, and nowhere else. There are no servers. You can back up to a file any time, or export a <code>.footprints</code> bundle and send it by AirDrop, WhatsApp or email.</p></details>
+        <details class="rv"><summary>How does sharing a map&nbsp;work?</summary><p>Make a Group map, then sync with the other phones while you're on the same Wi-Fi. One phone shows a pairing code, the others type it in, and the places travel directly between phones, encrypted. No cloud is involved.</p></details>
+        <details class="rv"><summary>Does it really work&nbsp;offline?</summary><p>Yes. The map data downloads with the app, and search covers 1.2 million places without a connection. Reel music is bundled in too.</p></details>
+        <details class="rv"><summary>What happens when I change&nbsp;phones?</summary><p>Back up to a file or export a <code>.footprints</code> bundle and import it on the new phone. On Android, the direct phone-to-phone transfer can also copy your places and photos across; the map data downloads again on the new phone.</p></details>
       </div>
     </div>
   </section>
